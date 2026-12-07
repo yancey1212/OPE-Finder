@@ -1,0 +1,15 @@
+{
+  "bin_width": 0.5,
+  "mz_min": 0.0,
+  "mz_max": 2000.0,
+  "loss_max": 1568.1528,
+  "feature_dim": 7137,
+  "hidden_dims": [
+    323,
+    32
+  ],
+  "n_folds": 5,
+  "batch_norm_eps": 1e-05,
+  "default_threshold": 0.5,
+  "normalize_intensity": true
+}
